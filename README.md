@@ -10,7 +10,7 @@ Bachelor's thesis project (Electronics, University of Batna, May 2016). A small 
 - When the temperature rises above the setpoint, a fan is turned ON to cool down.
 
 ## Demo
-Warming the LM35 sensor (for example by touching it or bringing a heat source close to it) raises the temperature shown on the LCD and turns the fan ON.
+Warming the LM335 sensor (for example by touching it or bringing a heat source close to it) raises the temperature shown on the LCD and turns the fan ON.
 
 ## Hardware
 - Microcontroller: PIC16F877A
