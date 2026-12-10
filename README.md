@@ -18,6 +18,8 @@ Warming the LM335 sensor (for example by touching it or bringing a heat source c
 - Display: LCD
 - Cooling: fan (motor)
 - L293D motor driver IC
+- Push buttons
+- swith
 - Crystal oscillator (clock for the microcontroller)
 - Resistors and capacitors
 
