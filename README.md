@@ -1,4 +1,4 @@
- Temperature Control with PIC16F877A
+ ## Temperature Control with PIC16F877A
 
 ## Overview
 Bachelor's thesis project (Electronics, University of Batna, May 2016). A small prototype of a temperature control system, similar to a simple air conditioning system.
