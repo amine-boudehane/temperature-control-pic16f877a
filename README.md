@@ -2,6 +2,8 @@
 
 ## Overview
 Bachelor's thesis project (Electronics, University of Batna, May 2016). A small prototype of a temperature control system, similar to a simple air conditioning system.
+> **Note:** This is one of my early projects (2016). Photos of the complete prototype are not available. My later projects show more advanced work.
+
 
 ## How it works
 The LM335 measures the temperature, the LCD displays it, and the PIC16F877A controls the fan speed with PWM through the L293D driver. The higher the temperature, the faster the fan.
