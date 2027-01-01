@@ -45,6 +45,9 @@ Warming the LM335 sensor raises the temperature on the LCD. The fan starts above
 ### Figure 5: PCB Layout (Proteus ARES)
 <img width="398" height="248" alt="Fig 5 PCB Layout (Proteus ARES)" src="https://github.com/user-attachments/assets/98e35a01-8449-4b9c-adfc-e8e3d66fb1b4" />
 
+### Wiring Diagram of PIC16F877A, LM335 Sensor and LCD
+<img width="344" height="358" alt="Fig 6 wiring diagram of PIC 16F877A, LM335sensor and LCD" src="https://github.com/user-attachments/assets/b75e8908-f134-4632-970c-a2eb93085d71" />
+
 ## Future improvements
 - Add heating: turn ON a lamp (used as a heater) when the temperature drops below a lower setpoint.
 
